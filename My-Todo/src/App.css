@@ -1,0 +1,51 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+input {
+  background: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  border: 3px solid white;
+}
+
+::placeholder {
+  color: white;
+}
+
+.todo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+button {
+  background-color: green;
+}
+
+button :hover {
+  padding: 20px;
+  outline: white;
+}
+
+.delete-btn {
+  background-color: red;
+}
+
+
+.btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+h1 {
+  padding: 10px;
+  border-bottom: 1px dashed white;
+}
